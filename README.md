@@ -249,7 +249,7 @@ alt="Email" height="30" width="40"/>
 
 <p align="center">
   <img
-    src="https://streak-stats.demolab.com/?user=loharprem471-max&theme=tokyonight&hide_border=true"
+    src="https://streak-stats.demolab.com?user=loharprem471-max&theme=tokyonight&hide_border=true"
     alt="GitHub Contribution Streak"
   />
 </p>
