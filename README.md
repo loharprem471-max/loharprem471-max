@@ -244,10 +244,10 @@ alt="Top Languages"/>
 # 🔥 Contribution Streak
 
 <p align="center">
-
-<img src="https://streak-stats.demolab.com/?user=loharprem471-max&theme=tokyonight&hide_border=true"
-alt="GitHub Contribution Streak"/>
-
+  <img
+    src="https://streak-stats.demolab.com/?user=loharprem471-max&theme=tokyonight&hide_border=true"
+    alt="GitHub Contribution Streak"
+  />
 </p>
 
 ---
