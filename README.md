@@ -247,10 +247,11 @@ alt="Email" height="30" width="40"/>
 
 # 🔥 Contribution Streak
 
+<!-- <h2 align="center">🔥 Contribution Streak</h2> -->
+
 <p align="center">
   <img
     src="https://streak-stats.demolab.com?user=loharprem471-max&theme=tokyonight&hide_border=true"
-    alt="GitHub Contribution Streak"
   />
 </p>
 
@@ -259,10 +260,9 @@ alt="Email" height="30" width="40"/>
 # 📈 Contribution Activity
 
 <p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=loharprem471-max&theme=github-compact&hide_border=true&area=true"
-alt="GitHub Contribution Activity Graph"/>
-
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=loharprem471-max&theme=tokyo-night&hide_border=true"
+  />
 </p>
 
 ---
