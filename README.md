@@ -229,13 +229,17 @@ alt="Email" height="30" width="40"/>
 
 <p align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=loharprem471-max&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"
-height="180"
-alt="GitHub Stats"/>
+<img
+  src="https://github-readme-stats.vercel.app/api?username=loharprem471-max&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true"
+  height="180"
+  alt="GitHub Stats"
+/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs?username=loharprem471-max&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
-height="180"
-alt="Top Languages"/>
+<img
+  src="https://github-readme-stats.vercel.app/api/top-langs?username=loharprem471-max&layout=compact&theme=tokyonight&hide_border=true&langs_count=8"
+  height="180"
+  alt="Top Languages"
+/>
 
 </p>
 
