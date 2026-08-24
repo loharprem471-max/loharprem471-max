@@ -407,17 +407,25 @@ I regularly practice programming problems and maintain my solutions on GitHub.
 
 # 📊 GitHub Activity Summary
 
+<!-- <h2 align="center">📌 GitHub Overview</h2> -->
+
 <p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=loharprem471-max&theme=tokyonight"
+    alt="GitHub Profile Details"
+  />
+</p>
 
-<img src="https://img.shields.io/github/commit-activity/y/loharprem471-max?style=for-the-badge&logo=git&label=COMMITS"
-alt="Commit Activity"/>
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=loharprem471-max&theme=tokyonight"
+    alt="Top Languages by Repository"
+  />
 
-<img src="https://img.shields.io/github/last-commit/loharprem471-max/Farmer-Connect?style=for-the-badge&logo=github&label=LAST%20COMMIT"
-alt="Last Commit"/>
-
-<img src="https://img.shields.io/github/repo-size/loharprem471-max/Farmer-Connect?style=for-the-badge&logo=github&label=PROJECT%20SIZE"
-alt="Repository Size"/>
-
+  <!--<img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=loharprem471-max&theme=tokyonight"
+    alt="Top Languages by Commit"
+  />-->
 </p>
 
 ---
