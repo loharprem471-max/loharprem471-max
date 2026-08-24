@@ -6,13 +6,13 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=loharprem471-max&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views"/>
-  <img src="https://img.shields.io/github/followers/loharprem471-max?label=Followers&style=flat&color=0e75b6" alt="GitHub Followers"/>
+  <!-- <img src="https://img.shields.io/github/followers/loharprem471-max?label=Followers&style=flat&color=0e75b6" alt="GitHub Followers"/> -->
 </p>
 
 <p align="center">
-  <a href="https://github.com/loharprem471-max">
+  <!-- <a href="https://github.com/loharprem471-max">
     <img src="https://img.shields.io/github/followers/loharprem471-max?style=social" alt="GitHub Followers"/>
-  </a>
+  </a> -->
   <a href="https://github.com/loharprem471-max?tab=repositories">
     <img src="https://img.shields.io/github/stars/loharprem471-max?affiliations=OWNER%2CCOLLABORATOR&style=social" alt="GitHub Stars"/>
   </a>
@@ -23,13 +23,10 @@
 ## 👨‍💻 About Me
 
 * 💻 Software Engineer from India
-* 🚀 Passionate about **Full Stack Development**
 * ☕ Building applications with **Java & Spring Boot**
 * 🎨 Creating modern web applications with **Angular & TypeScript**
 * 🗄️ Working with **MariaDB, MySQL & SQL**
 * 🔐 Interested in **REST APIs, JWT Authentication & Backend Development**
-* 🧩 Practicing **Data Structures & Algorithms**
-* 📚 Continuously learning and improving my development skills
 * 💬 Ask me about **Java, Spring Boot, Angular & Full Stack Development**
 * 📫 Reach me at **[loharprem471@gmail.com](mailto:loharprem471@gmail.com)**
 
@@ -317,40 +314,6 @@ alt="View Farmer Connect"/>
 
 </td>
 
-<td width="50%" valign="top">
-
-<h3 align="center">💻 Java Program Collection</h3>
-
-<p align="center">
-
-<a href="https://github.com/loharprem471-max">
-
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=loharprem471-max&repo=Java-Program-Collection&theme=tokyonight&hide_border=true"
-alt="Java Program Collection"/>
-
-</a>
-
-</p>
-
-<p align="center">
-A collection of Java programs, coding problems and problem-solving solutions.
-</p>
-
-<p align="center">
-<b>Java • DSA • Problem Solving • HackerRank</b>
-</p>
-
-<p align="center">
-
-<a href="https://github.com/loharprem471-max?tab=repositories">
-<img src="https://img.shields.io/badge/View%20Repositories-181717?style=for-the-badge&logo=github"
-alt="View Repositories"/>
-</a>
-
-</p>
-
-</td>
-
 </tr>
 </table>
 
@@ -377,37 +340,9 @@ alt="SQL"/>
 
 </p>
 
----
+<!-- # 📊 GitHub Activity Summary
 
-# 🧩 Coding & Problem Solving
 
-<p align="center">
-
-<a href="https://www.hackerrank.com/prem-lohar" target="_blank">
-
-<img src="https://img.shields.io/badge/HackerRank-Problem%20Solving-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white"
-alt="HackerRank"/>
-
-</a>
-
-<a href="https://github.com/loharprem471-max?tab=repositories" target="_blank">
-
-<img src="https://img.shields.io/badge/GitHub-Daily%20Coding-181717?style=for-the-badge&logo=github&logoColor=white"
-alt="GitHub Coding"/>
-
-</a>
-
-</p>
-
-<p align="center">
-I regularly practice programming problems and maintain my solutions on GitHub.
-</p>
-
----
-
-# 📊 GitHub Activity Summary
-
-<!-- <h2 align="center">📌 GitHub Overview</h2> -->
 
 <p align="center">
   <img
@@ -425,8 +360,8 @@ I regularly practice programming problems and maintain my solutions on GitHub.
   <!--<img
     src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=loharprem471-max&theme=tokyonight"
     alt="Top Languages by Commit"
-  />-->
-</p>
+  />
+</p>-->
 
 ---
 
@@ -443,49 +378,6 @@ I regularly practice programming problems and maintain my solutions on GitHub.
   →   <b>🚀 Real-World Projects</b>
 
 </p>
-
----
-
-# 📚 Current Learning Focus
-
-<table align="center">
-
-<tr>
-
-<td align="center">
-☕<br/>
-<b>Java</b><br/>
-Core & Advanced
-</td>
-
-<td align="center">
-🌱<br/>
-<b>Spring Boot</b><br/>
-Backend
-</td>
-
-<td align="center">
-🅰️<br/>
-<b>Angular</b><br/>
-Frontend
-</td>
-
-<td align="center">
-🗄️<br/>
-<b>SQL</b><br/>
-Database
-</td>
-
-<td align="center">
-🧩<br/>
-<b>DSA</b><br/>
-Problem Solving
-</td>
-
-</tr>
-
-</table>
-
 ---
 
 # 🤝 Let's Connect
