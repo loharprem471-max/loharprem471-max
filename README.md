@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Prem Lohar</h1>
 
 <h3 align="center">
-  💻 Software Engineer 
+   Software Engineer 
 </h3>
 
 <p align="center">
