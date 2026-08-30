@@ -59,167 +59,138 @@ alt="Email" height="30" width="40"/>
 </p>
 
 ---
-
-<h2 align="center">🛠️ Languages & Tools</h2>
-
-<h3 align="center">💻 Programming Languages</h3>
+<h3 align="center">🛠️ Skills & Technologies</h3>
 
 <p align="center">
+
+  <!-- Programming Languages -->
   <a href="https://www.java.com/" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="55" height="55" alt="Java"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
+
   <a href="https://www.python.org/" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="55" height="55" alt="Python"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
+
   <a href="https://www.w3schools.com/c/c_intro.php" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="55" height="55" alt="C"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
+
   <a href="https://www.w3schools.com/cpp/" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="55" height="55" alt="C++"/>
   </a>
-</p>
+  &nbsp;&nbsp;
 
-<p align="center">
-  <b>Java</b>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <b>Python</b>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <b>C</b>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <b>C++</b>
-</p>
-
----
-
-<h3 align="center">🎨 Frontend Development</h3>
-
-<p align="center">
+  <!-- Frontend -->
   <a href="https://angular.dev/" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angular/angular-original.svg" width="55" height="55" alt="Angular"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
+
   <a href="https://www.typescriptlang.org/" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="55" height="55" alt="TypeScript"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
+
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" width="55" height="55" alt="HTML5"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
+
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" width="55" height="55" alt="CSS3"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
+
   <a href="https://getbootstrap.com/" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-original.svg" width="55" height="55" alt="Bootstrap"/>
   </a>
-</p>
+  &nbsp;&nbsp;
 
-<p align="center">
-  <b>Angular</b>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <b>TypeScript</b>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <b>HTML5</b>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <b>CSS3</b>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <b>Bootstrap</b>
-</p>
-
----
-
-<h3 align="center">⚙️ Backend Development</h3>
-
-<p align="center">
+  <!-- Backend -->
   <a href="https://spring.io/projects/spring-boot" target="_blank">
     <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" width="55" height="55" alt="Spring Boot"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
+
   <a href="https://nodejs.org/" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="55" height="55" alt="Node.js"/>
   </a>
-</p>
+  &nbsp;&nbsp;
 
-<p align="center">
-  <b>Spring Boot</b>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <b>Node.js</b>
-</p>
-
----
-
-<h3 align="center">🗄️ Database</h3>
-
-<p align="center">
+  <!-- Database -->
   <a href="https://mariadb.org/" target="_blank">
     <img src="https://www.vectorlogo.zone/logos/mariadb/mariadb-icon.svg" width="55" height="55" alt="MariaDB"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
+
   <a href="https://www.mysql.com/" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" width="55" height="55" alt="MySQL"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
+
   <a href="https://www.oracle.com/database/" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/oracle/oracle-original.svg" width="55" height="55" alt="Oracle"/>
   </a>
-</p>
+  &nbsp;&nbsp;
 
-<p align="center">
-  <b>MariaDB</b>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <b>MySQL</b>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <b>Oracle</b>
-</p>
-
----
-
-<h3 align="center">🔧 Tools & Technologies</h3>
-
-<p align="center">
+  <!-- Tools -->
   <a href="https://git-scm.com/" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="55" height="55" alt="Git"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
+
   <a href="https://github.com/" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/github/github-original.svg" width="55" height="55" alt="GitHub"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
+
   <a href="https://www.postman.com/" target="_blank">
     <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="55" height="55" alt="Postman"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
+
   <a href="https://www.figma.com/" target="_blank">
     <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" width="55" height="55" alt="Figma"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
+
   <a href="https://www.linux.org/" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="55" height="55" alt="Linux"/>
   </a>
-  &nbsp;&nbsp;&nbsp;
+  &nbsp;&nbsp;
+
   <a href="https://www.selenium.dev/" target="_blank">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/selenium/selenium-original.svg" width="55" height="55" alt="Selenium"/>
   </a>
+
 </p>
 
 <p align="center">
-  <b>Git</b>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <b>GitHub</b>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <b>Postman</b>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <b>Figma</b>
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <b>Linux</b>
-  &nbsp;&nbsp;&nbsp;&nbsp;
+  <b>Java</b> •
+  <b>Python</b> •
+  <b>C</b> •
+  <b>C++</b> •
+  <b>Angular</b> •
+  <b>TypeScript</b> •
+  <b>HTML5</b> •
+  <b>CSS3</b> •
+  <b>Bootstrap</b> •
+  <b>Spring Boot</b> •
+  <b>Node.js</b> •
+  <b>MariaDB</b> •
+  <b>MySQL</b> •
+  <b>Oracle</b> •
+  <b>Git</b> •
+  <b>GitHub</b> •
+  <b>Postman</b> •
+  <b>Figma</b> •
+  <b>Linux</b> •
   <b>Selenium</b>
 </p>
-
 ---
 
 # 📊 GitHub Analytics
