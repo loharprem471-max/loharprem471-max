@@ -13,9 +13,9 @@
   <!-- <a href="https://github.com/loharprem471-max">
     <img src="https://img.shields.io/github/followers/loharprem471-max?style=social" alt="GitHub Followers"/>
   </a> -->
-  <a href="https://github.com/loharprem471-max?tab=repositories">
+  <!-- <a href="https://github.com/loharprem471-max?tab=repositories">
     <img src="https://img.shields.io/github/stars/loharprem471-max?affiliations=OWNER%2CCOLLABORATOR&style=social" alt="GitHub Stars"/>
-  </a>
+  </a> -->
 </p>
 
 ---
